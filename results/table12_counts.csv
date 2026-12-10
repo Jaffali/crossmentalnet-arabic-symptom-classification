@@ -1,0 +1,5 @@
+error_type,count,mean_entropy,deferred_at_90%
+Suicidality -> other (FN),0,,0
+Other -> suicidality (FP),2,0.7020508085648871,1
+All errors,16,0.7347631614066366,14
+Correct predictions (reference),1050,0.06744426011754036,93
