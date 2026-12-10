@@ -72,7 +72,7 @@ The runs in the article used Kaggle notebooks with one NVIDIA T4 GPU.
 ## Installation outside Kaggle
 
 ```bash
-git clone https://github.com/<user>/crossmentalnet-arabic-symptom-classification.git
+git clone https://github.com/Jaffali/crossmentalnet-arabic-symptom-classification.git
 cd crossmentalnet-arabic-symptom-classification
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
